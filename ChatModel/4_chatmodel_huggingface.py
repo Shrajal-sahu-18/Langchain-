@@ -9,3 +9,6 @@ llm = HuggingFaceEndpoint(
 )
 
 model = ChatHuggingFace(llm = llm)
+
+
+result = model.invoke("What is the capatial of india")
