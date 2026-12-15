@@ -10,3 +10,4 @@ llm = HuggingFacePipeline.from_model_id(
     )
 
 )
+model = ChatHuggingFace(llm = llm)
