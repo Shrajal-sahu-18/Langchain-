@@ -9,3 +9,6 @@ documents = [
     "Paris is the capital of france."
 
 ]
+
+
+result = embedding.embed_documents(documents)
