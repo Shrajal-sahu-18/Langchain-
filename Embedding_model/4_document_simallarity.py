@@ -16,3 +16,5 @@ documents = [
 ]
 
 query = 'tell me about virat kohli.'
+
+doc_embeddings = emedding.embed_documents(documents) #5 Vector
