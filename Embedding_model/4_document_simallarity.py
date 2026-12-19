@@ -14,3 +14,5 @@ documents = [
     "rohit sharma is known for his elegent batting and record-breaking double centuries.",
     "jasprit bumrah is an indian fast bowler known for his unorthodox action and vorkers."
 ]
+
+query = 'tell me about virat kohli.'
