@@ -8,3 +8,5 @@ documents = [
     "Paris is the capital of france."
 
 ]
+
+vector = embedding.embed_documents(documents)
