@@ -10,3 +10,4 @@ documents = [
 ]
 
 vector = embedding.embed_documents(documents)
+print(str(vector))
