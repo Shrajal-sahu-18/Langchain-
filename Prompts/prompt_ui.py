@@ -20,4 +20,7 @@ def load_model():
 
     )
 
+    model = ChatHuggingFace(llm = llm)
+    return model
+
 
