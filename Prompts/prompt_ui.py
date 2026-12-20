@@ -27,3 +27,9 @@ model = load_model()
 
 
 st.header('Reasearch Tool')
+
+paper_input = st.selectbox("Select Reasearch Paper Name",["Select...","Attention is all you need 2017.","Bert: pre-trainning of deep Bidirectional Transformers","GPT-3:Language are few-Shot Learners","Diffusion Models Beat GANs on Image Synthesis"])
+
+style_input = st.selectbox("Select Explanation Style",["Begineer-friendly","Technical","Code-Oriented","Mathametical"])
+
+length_input = st.selectbox("Select Explanation Length",["Short (1-2 paragraph)","Medium(3-5 Paragraph)","Long (detailed Explanation)"])
