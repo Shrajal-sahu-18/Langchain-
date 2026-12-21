@@ -17,3 +17,5 @@ messages = [
     SystemMessage(content = 'You are a very helpful assistant'),
     HumanMessage(content = 'Tell me about Langchain')
 ]
+
+result = model.invoke(messages)
