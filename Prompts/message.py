@@ -12,3 +12,8 @@ llm = HuggingFacePipeline.from_model_id(
 )
 
 model = ChatHuggingFace(llm = llm)
+
+messages = [
+    SystemMessage(content = 'You are a very helpful assistant'),
+    HumanMessage(content = 'Tell me about Langchain')
+]
