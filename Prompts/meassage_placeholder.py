@@ -10,3 +10,10 @@ chat_history = []
 # Load Chat History
 with open('chat_history.txt') as f:
     chat_history.extend(f.readlines())
+
+print(chat_history)
+#Create prompt
+prompt =  chat_template = ({
+    'chat_history':chat_history,
+    'query':'where is my refund'
+})
