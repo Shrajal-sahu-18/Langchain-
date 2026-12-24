@@ -10,3 +10,5 @@ model = HuggingFacePipeline.from_model_id(
         "return_full_text":False
     }   
 )
+
+model = ChatHuggingFace(llm = model)
