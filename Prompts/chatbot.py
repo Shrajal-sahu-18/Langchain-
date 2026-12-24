@@ -12,3 +12,7 @@ model = HuggingFacePipeline.from_model_id(
 )
 
 model = ChatHuggingFace(llm = model)
+
+chat_history = [
+    SystemMessage(content = 'You are a helpfull assistant')
+]
