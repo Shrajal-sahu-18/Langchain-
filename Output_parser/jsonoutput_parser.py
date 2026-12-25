@@ -22,3 +22,6 @@ template = PromptTemplate(
 )
 
 prompt =template.format()
+
+
+result = model.invoke(prompt)
