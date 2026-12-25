@@ -20,3 +20,5 @@ template = PromptTemplate(
     input_variables=[],
     partial_variables={'format_instruction':parser.get_format_insturctions()}
 )
+
+prompt =template.format()
