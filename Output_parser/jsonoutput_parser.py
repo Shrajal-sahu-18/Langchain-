@@ -10,3 +10,5 @@ llm = HuggingFaceEndpoint(
     repo_id = "google/gamma-2-2b-it",
     task = "text-generation"
 )
+
+model = ChatHuggingFace(llm = llm)
