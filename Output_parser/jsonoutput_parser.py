@@ -12,3 +12,5 @@ llm = HuggingFaceEndpoint(
 )
 
 model = ChatHuggingFace(llm = llm)
+
+parser = JsonOutputParser()
