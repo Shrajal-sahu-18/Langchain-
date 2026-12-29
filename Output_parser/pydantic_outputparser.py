@@ -5,3 +5,9 @@ from langchain_core.prompts import PromptTemplate
 from pydantic import BaseModel,Field
 
 load_dotenv()
+
+#Define the model
+llm = HuggingFaceEndpoint(
+    repo_id = "google/lama-2-2b-it",
+    task = "text-generation"
+)
