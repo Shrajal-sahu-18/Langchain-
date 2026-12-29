@@ -20,3 +20,9 @@ class person(BaseModel):
     city : str = Field(description='name of the city the person belongs to')
 
 parser = PydanticOutputParser(pydantic_object=person)
+
+template = PromptTemplate(
+    template = 'Generate the name ,age and city of a fictionaol {place} person \n {format_instruction}',
+    input_variables= ['place'],
+    partial_variables= {'format_instruction':parser.get_format_instruction()}
+)
