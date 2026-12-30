@@ -28,3 +28,5 @@ template = PromptTemplate(
 )
 
 chain = template | model | parser
+result = chain.invoke({'place':"'indian"})
+print(result)
