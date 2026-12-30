@@ -26,3 +26,5 @@ template = PromptTemplate(
     input_variables= ['place'],
     partial_variables= {'format_instruction':parser.get_format_instruction()}
 )
+
+chain = template | model | parser
